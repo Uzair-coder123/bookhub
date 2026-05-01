@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Add Book</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 p-10">
+
+<form action="/books" method="POST"
+class="bg-white p-8 rounded shadow max-w-lg mx-auto">
+
+<h1 class="text-3xl font-bold text-center mb-6 text-green-600">
+Add Book
+</h1>
+
+<input name="title" placeholder="Title"
+class="border p-2 w-full mb-3 rounded">
+
+<input name="author" placeholder="Author"
+class="border p-2 w-full mb-3 rounded">
+
+<input name="price" placeholder="Price"
+class="border p-2 w-full mb-3 rounded">
+
+<input name="category" placeholder="Category"
+class="border p-2 w-full mb-3 rounded">
+
+<input name="pages" placeholder="Pages"
+class="border p-2 w-full mb-3 rounded">
+
+<button class="bg-green-500 text-white w-full py-2 rounded">
+Add Book
+</button>
+
+</form>
+
+</body>
+</html>
